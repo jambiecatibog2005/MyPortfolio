@@ -170,5 +170,22 @@ section p {
     section {
         padding: 60px 7%;
     }
+    .home-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #4f7cff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
 }
+
+.home-button:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+}
+
 
