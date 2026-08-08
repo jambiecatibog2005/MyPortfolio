@@ -170,5 +170,25 @@ section p {
     section {
         padding: 60px 7%;
     }
+    #contact p {
+    margin-bottom: 12px;
 }
+
+#contact p:last-child {
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #141e3c;
+    color: white;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+}
+
 
